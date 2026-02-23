@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<!-- SITE: Agnetic — Hero: "Agents doesn't just cut work. It multiplies revenue" | Path: lp/agentic-minisite/ -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>monday CRM – Revenue Intelligence Execution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Nav bar -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <img src="assets/logo.png" alt="monday CRM" class="nav__logo-img" width="28" height="28" />
+      </a>
+      <div class="nav__links">
+        <a href="#">Product</a>
+        <a href="#">Solutions</a>
+        <a href="#">Resources</a>
+        <a href="#">Pricing</a>
+      </div>
+      <div class="nav__actions">
+        <a href="#" class="nav__login">Log in</a>
+        <a href="#" class="btn btn--primary btn--nav">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero (agentic look & feel: dark, centered, cyan accent) -->
+  <section class="hero hero--agentic">
+    <div class="hero__inner">
+      <div class="hero__content">
+        <p class="hero__pill">Revenue Intelligence Execution</p>
+        <h1 class="hero__headline">
+          <span class="hero__headline-line">Your pipeline doesn't stop<br>at headcount anymore</span>
+        </h1>
+        <p class="hero__body">
+          monday CRM turns your revenue context into an agentic workforce that runs your pipeline — the way you would, at a scale you never could.
+        </p>
+        <div class="hero__ctas">
+          <a href="#" class="btn btn--primary">Get Started</a>
+          <a href="#" class="btn btn--secondary btn--outline-cyan">
+            Talk to Agents
+            <span class="btn__icon btn__icon--agents" aria-hidden="true">
+              <svg viewBox="0 0 14 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="2" y1="8" x2="2" y2="4"/><line x1="6" y1="10" x2="6" y2="2"/><line x1="10" y1="7" x2="10" y2="5"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Before/after comparison (under CTA) -->
+      <div class="comparison comparison--in-hero" aria-label="Compare views">
+        <div class="comparison__glow" aria-hidden="true"></div>
+        <div class="comparison__inner" style="--position-pct: 50%; --reveal: 50%; --reveal-pct: 0.5;">
+          <div class="comparison__labels">
+            <span class="comparison__label comparison__label--left">Your old way to revenue</span>
+            <span class="comparison__label comparison__label--right">The agentic way to scale</span>
+          </div>
+          <div class="comparison__slider-wrap" id="comparison-track">
+            <div class="comparison__slider-track">
+              <div class="comparison__handle" id="comparison-handle" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0" aria-label="Drag to compare views">
+                <span class="comparison__handle-grip comparison__handle-grip--image" aria-hidden="true">
+                  <img src="assets/Finger.svg" alt="" class="comparison__handle-img" width="56" height="80" />
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="comparison__frame" id="comparison-frame">
+            <div class="comparison__img comparison__img--base" aria-hidden="true">
+              <img src="assets/slider-deals.png" alt="Your old way to revenue" />
+            </div>
+            <div class="comparison__reveal" id="comparison-reveal">
+              <div class="comparison__img comparison__img--overlay" aria-hidden="true">
+                <img src="assets/slider-agent-dashboard.png" alt="The agentic way to scale" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Unlocks carousel -->
+  <section class="unlocks" aria-label="What becomes possible">
+    <div class="unlocks__inner">
+      <h2 class="unlocks__h1">Agents don't just cut work<br>They multiply revenue</h2>
+      <p class="unlocks__h2">Not just faster, not just easier—scale your revenue in a fundamentally limitless way.</p>
+
+      <div class="unlocks__carousel" id="unlocks-carousel">
+        <button type="button" class="unlocks__arrow unlocks__arrow--prev" id="unlocks-prev" aria-label="Previous card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button type="button" class="unlocks__arrow unlocks__arrow--next" id="unlocks-next" aria-label="Next card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+        <div class="unlocks__track-wrap">
+          <div class="unlocks__track" id="unlocks-track">
+            <article class="unlocks__card">
+              <div class="unlocks__card-visual" aria-hidden="true">
+                <span class="unlocks__placeholder">Visual placeholder</span>
+              </div>
+              <div class="unlocks__card-content">
+                <h3 class="unlocks__card-title">Infinite reach</h3>
+                <p class="unlocks__card-subtitle">One seller. Thousands of deals. Simultaneously.</p>
+                <p class="unlocks__card-body">Your best rep used to cover 50 active deals. With agents executing prospecting, qualifying, and follow-up autonomously, that same rep now orchestrates 500. The capacity ceiling is gone. Every lead gets worked. Every deal gets attention. Nothing slips.</p>
+              </div>
+            </article>
+            <article class="unlocks__card">
+              <div class="unlocks__card-visual" aria-hidden="true">
+                <span class="unlocks__placeholder">Visual placeholder</span>
+              </div>
+              <div class="unlocks__card-content">
+                <h3 class="unlocks__card-title">Perfect memory</h3>
+                <p class="unlocks__card-subtitle">Every conversation. Every signal. Deep context layer</p>
+                <p class="unlocks__card-body">Agents never forget a detail. They know every stakeholder interaction, every objection raised, every commitment made — across your entire pipeline, in real time. Context that used to live in a rep's notebook now powers execution across every deal.</p>
+              </div>
+            </article>
+            <article class="unlocks__card">
+              <div class="unlocks__card-visual" aria-hidden="true">
+                <span class="unlocks__placeholder">Visual placeholder</span>
+              </div>
+              <div class="unlocks__card-content">
+                <h3 class="unlocks__card-title">24/7 execution</h3>
+                <p class="unlocks__card-subtitle">Your pipeline never sleeps. Your agents never stop.</p>
+                <p class="unlocks__card-body">A lead comes in at 2am. Agents qualify it, route it, and follow up before your team logs in. A deal stalls on Friday. Agents detect it and re-engage by Monday morning. Execution happens around the clock — not just during business hours.</p>
+              </div>
+            </article>
+            <article class="unlocks__card">
+              <div class="unlocks__card-visual" aria-hidden="true">
+                <span class="unlocks__placeholder">Visual placeholder</span>
+              </div>
+              <div class="unlocks__card-content">
+                <h3 class="unlocks__card-title">Predictive intervention</h3>
+                <p class="unlocks__card-subtitle">Risks flagged and acted on before they cost you.</p>
+                <p class="unlocks__card-body">Agents don't wait for your forecast call to surface problems. They monitor every deal continuously, detect drift the moment it starts, and intervene autonomously — re-engaging cold stakeholders, escalating at-risk deals, and keeping your pipeline honest without a single manual check-in.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="unlocks__dots" aria-hidden="true">
+          <button type="button" class="unlocks__dot is-active" data-index="0" aria-label="Go to card 1"></button>
+          <button type="button" class="unlocks__dot" data-index="1" aria-label="Go to card 2"></button>
+          <button type="button" class="unlocks__dot" data-index="2" aria-label="Go to card 3"></button>
+          <button type="button" class="unlocks__dot" data-index="3" aria-label="Go to card 4"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Agents & humans – floating personas, hover reveals agent cards -->
+  <section class="agent-network" aria-label="Agents and humans">
+    <div class="agent-network__inner">
+      <h1 class="agent-network__title">You command, they execute</h1>
+      <h2 class="agent-network__subtitle">Your agents run together 24/7 to accelerate your revenue motion</h2>
+
+      <p class="agent-network__hint">Hover your role to see your agents</p>
+      <div class="agent-network__diagram" id="agent-network-diagram">
+        <div class="agent-network__personas" id="agent-personas">
+          <div class="persona-node" data-persona="Account Manager" data-index="0">
+            <button type="button" class="persona-circle" data-persona="Account Manager" aria-label="Account Manager – show agents">
+              <span class="persona-circle__avatar" aria-hidden="true">
+                <img src="assets/personas/persona-1.png" alt="" class="persona-circle__img" />
+              </span>
+              <span class="persona-circle__label">Account Manager</span>
+            </button>
+          </div>
+          <div class="persona-node" data-persona="Account Executive" data-index="1">
+            <button type="button" class="persona-circle" data-persona="Account Executive" aria-label="Account Executive – show agents">
+              <span class="persona-circle__avatar" aria-hidden="true">
+                <img src="assets/personas/persona-2.png" alt="" class="persona-circle__img" />
+              </span>
+              <span class="persona-circle__label">Account Executive</span>
+            </button>
+          </div>
+          <div class="persona-node" data-persona="Sales Manager" data-index="2">
+            <button type="button" class="persona-circle" data-persona="Sales Manager" aria-label="Sales Manager – show agents">
+              <span class="persona-circle__avatar" aria-hidden="true">
+                <img src="assets/personas/persona-3.png" alt="" class="persona-circle__img" />
+              </span>
+              <span class="persona-circle__label">Sales Manager</span>
+            </button>
+          </div>
+          <div class="persona-node" data-persona="RevOps" data-index="3">
+            <button type="button" class="persona-circle" data-persona="RevOps" aria-label="RevOps – show agents">
+              <span class="persona-circle__avatar" aria-hidden="true">
+                <img src="assets/personas/persona-4.png" alt="" class="persona-circle__img" />
+              </span>
+              <span class="persona-circle__label">RevOps</span>
+            </button>
+          </div>
+          <div class="persona-node" data-persona="Marketer" data-index="4">
+            <button type="button" class="persona-circle" data-persona="Marketer" aria-label="Marketer – show agents">
+              <span class="persona-circle__avatar" aria-hidden="true">
+                <img src="assets/personas/persona-5.png" alt="" class="persona-circle__img" />
+              </span>
+              <span class="persona-circle__label">Marketer</span>
+            </button>
+          </div>
+          <div class="persona-node" data-persona="CRO" data-index="5">
+            <button type="button" class="persona-circle" data-persona="CRO" aria-label="CRO – show agents">
+              <span class="persona-circle__avatar" aria-hidden="true">
+                <img src="assets/personas/persona-6.png" alt="" class="persona-circle__img" />
+              </span>
+              <span class="persona-circle__label">CRO</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="agent-network__agents" id="agent-nodes">
+          <div class="agent-node" data-agent="prospecting" data-index="0">
+            <div class="agent-circle">
+              <img src="assets/agents/agent-1.png" alt="Prospecting agent" class="agent-circle__img" />
+            </div>
+            <h3 class="agent-node__label">Prospecting agents</h3>
+            <p class="agent-node__desc">Find, enrich, qualify, and route leads based on your ideal customer profile and live pipeline context.</p>
+          </div>
+          <div class="agent-node" data-agent="outreach" data-index="1">
+            <div class="agent-circle">
+              <img src="assets/agents/agent-2.png" alt="Outreach agent" class="agent-circle__img" />
+            </div>
+            <h3 class="agent-node__label">Outreach agents</h3>
+            <p class="agent-node__desc">Craft hyper-personalized emails and sequences that sound like your best rep — at any scale.</p>
+          </div>
+          <div class="agent-node" data-agent="sdr" data-index="2">
+            <div class="agent-circle">
+              <img src="assets/agents/agent-3.png" alt="SDR agent" class="agent-circle__img" />
+            </div>
+            <h3 class="agent-node__label">SDR agent</h3>
+            <p class="agent-node__desc">The voice agent that calls prospects, re-engages cold leads, and books meetings autonomously.</p>
+          </div>
+          <div class="agent-node" data-agent="risk" data-index="3">
+            <div class="agent-circle">
+              <img src="assets/agents/agent-4.png" alt="Risk agent" class="agent-circle__img" />
+            </div>
+            <h3 class="agent-node__label">Risk agents</h3>
+            <p class="agent-node__desc">Monitor every deal and flag stakeholder drift, stalled stages, or forecast risk before it costs you.</p>
+          </div>
+          <div class="agent-node" data-agent="execution" data-index="4">
+            <div class="agent-circle">
+              <img src="assets/agents/agent-5.png" alt="Execution agent" class="agent-circle__img" />
+            </div>
+            <h3 class="agent-node__label">Execution agents</h3>
+            <p class="agent-node__desc">Draft follow-ups, update CRM, move deal stages — so your reps never touch admin again.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky chat widget -->
+  <div class="chat-widget" id="chat-widget" aria-expanded="false">
+    <div class="chat-widget__trigger" id="chat-widget-trigger" aria-label="Open chat">
+      <img src="assets/agent-chat.png" alt="" class="chat-widget__avatar" width="56" height="56" />
+      <span class="chat-widget__trigger-label">Chat with SDR agent</span>
+    </div>
+    <div class="chat-widget__panel" id="chat-widget-panel">
+      <div class="chat-widget__header">
+        <img src="assets/agent-chat.png" alt="" class="chat-widget__header-avatar" width="40" height="40" />
+        <span class="chat-widget__title">Chat with agent</span>
+        <button type="button" class="chat-widget__close" id="chat-widget-close" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="chat-widget__messages" id="chat-widget-messages">
+        <p class="chat-widget__placeholder">Start a conversation with your revenue agent.</p>
+      </div>
+      <div class="chat-widget__input-wrap">
+        <input type="text" class="chat-widget__input" id="chat-widget-input" placeholder="Type a message..." autocomplete="off" />
+        <button type="button" class="chat-widget__send" id="chat-widget-send" aria-label="Send">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="comparison-slider.js"></script>
+  <script src="unlocks-carousel.js"></script>
+  <script src="agent-filter.js"></script>
+  <script src="chat-widget.js"></script>
+</body>
+</html>
